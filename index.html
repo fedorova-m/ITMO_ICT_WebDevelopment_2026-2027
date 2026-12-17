@@ -8,7 +8,7 @@
         
         <link rel="canonical" href="https://fedorova-m.github.io/ITMO_ICT_WebDevelopment_2026-2027/">
         <link rel="shortcut icon" href="img/favicon.ico">
-        <title>Лабораторная работа №3</title>
+        <title>Лабораторная работа №4</title>
         <link href="css/bootstrap.min.css" rel="stylesheet">
         <link href="css/fontawesome.min.css" rel="stylesheet">
         <link href="css/brands.min.css" rel="stylesheet">
@@ -24,7 +24,7 @@
     <body class="homepage">
         <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
             <div class="container">
-                <a class="navbar-brand" href=".">Лабораторная работа №3</a>
+                <a class="navbar-brand" href=".">Лабораторная работа №4</a>
 
                 <!-- Expanded navigation -->
                 <div id="navbar-collapse" class="navbar-collapse collapse">
@@ -53,45 +53,37 @@
     <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-bs-level="1"><a href="#laboratory-work-3-django-rest-framework-clinic-api" class="nav-link">Laboratory work 3. Django REST Framework clinic API</a>
+            <li class="nav-item" data-bs-level="1"><a href="#4-react" class="nav-link">Лабораторная работа 4. Клиент клиники на React</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-bs-level="2"><a href="#goal" class="nav-link">Goal</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#variant-summary" class="nav-link">Variant summary</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">Цель</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#architecture" class="nav-link">Architecture</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">Что сделано</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#data-model" class="nav-link">Data model</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">Стек</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#auth-djoser" class="nav-link">Auth (Djoser)</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_4" class="nav-link">Экраны и эндпоинты</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#api-endpoints" class="nav-link">API endpoints</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_5" class="nav-link">Роли</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#frontend-pages" class="nav-link">Frontend pages</a>
+            <li class="nav-item" data-bs-level="2"><a href="#cors-43" class="nav-link">CORS (практика 4.3)</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#practice-31-32" class="nav-link">Practice 3.1 / 3.2</a>
+            <li class="nav-item" data-bs-level="2"><a href="#42" class="nav-link">Практика 4.2</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#run" class="nav-link">Run</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#postgresql-note" class="nav-link">PostgreSQL note</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_6" class="nav-link">Запуск клиники</a>
               <ul class="nav flex-column">
               </ul>
             </li>
@@ -102,302 +94,183 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="laboratory-work-3-django-rest-framework-clinic-api">Laboratory work 3. Django REST Framework clinic API</h1>
-<p><strong>Student:</strong> Fedorova Maria<br />
-<strong>Group:</strong> K3339<br />
-<strong>Variant:</strong> 10 — Medical clinic</p>
-<hr />
-<h2 id="goal">Goal</h2>
-<p>Build a REST API with Django, Django REST Framework, Djoser token auth and PostgreSQL. Cover the clinic domain, analytical queries from the assignment, MkDocs documentation and a React client (same folder architecture as Lab 2).</p>
-<hr />
-<h2 id="variant-summary">Variant summary</h2>
-<p>The system stores doctors, work schedules, cabinets, price-list services, patients (medical cards) and paid appointments. After each visit the patient pays for the service separately.</p>
-<p>Implemented operations:</p>
+<h1 id="4-react">Лабораторная работа 4. Клиент клиники на React</h1>
+<p><strong>Студент:</strong> Федорова Мария<br />
+<strong>Группа:</strong> K3339<br />
+<strong>Вариант:</strong> 10 — медицинская клиника</p>
+<h2 id="_1">Цель</h2>
+<p>На основе бэкенда третьей лабораторной работы реализован фронтенд на React. Экраны клиники сделаны на React и библиотеке Material UI и связаны с REST API.</p>
+<h2 id="_2">Что сделано</h2>
 <ol>
-<li>User registration / login via <strong>Djoser</strong> (<code>/api/auth/</code>)</li>
-<li>CRUD for doctors, patients, cabinets, services, appointments</li>
-<li>Mark appointment as paid</li>
-<li>Analytical endpoints listed in the variant</li>
-<li>Staff report for doctors in a date range</li>
+<li>Практика 4.1 (базовый JavaScript) не сдаётся.</li>
+<li>Практика 4.2 — компоненты, роутинг, список и форма. Клиент и API воинов лежат в <code>practice/practice_4_2</code>.</li>
+<li>Практика 4.3 — CORS. Для клиники origin Vite разрешены в <code>backend/config/settings.py</code>. Для практики 4.2 — в настройках <code>practice/practice_4_2/backend</code>.</li>
+<li>Реализованы экраны предметной области: врачи, медкарта, приёмы, оплата, аналитика.</li>
+<li>Вход, регистрация и смена логина/пароля ходят в Djoser.</li>
+<li>Экраны клиники ходят в REST API бэкенда.</li>
+<li>Подключён Material UI: тема, панель навигации, каталог врачей, формы входа, регистрации и учётных данных.</li>
+<li>Этот отчёт — страница MkDocs.</li>
 </ol>
-<hr />
-<h2 id="architecture">Architecture</h2>
+<h2 id="_3">Стек</h2>
 <table>
 <thead>
 <tr>
-<th>Layer</th>
-<th>Stack</th>
+<th>Слой</th>
+<th>Технологии</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Backend</td>
-<td>Django 6 + DRF + Djoser (Token)</td>
+<td>Клиент</td>
+<td>React, Vite, React Router, axios, Material UI</td>
 </tr>
 <tr>
-<td>Database</td>
-<td>PostgreSQL (<code>tours_db</code>, schema <code>clinic</code>)</td>
+<td>Сервер</td>
+<td>Django 6, DRF, Djoser (токен), drf-spectacular</td>
 </tr>
 <tr>
-<td>Frontend</td>
-<td>React (Vite) + axios + SCSS</td>
+<td>База</td>
+<td>PostgreSQL, схема <code>clinic</code> в <code>tours_db</code></td>
 </tr>
 <tr>
-<td>Docs</td>
+<td>Документация</td>
 <td>MkDocs</td>
 </tr>
 </tbody>
 </table>
-<pre><code class="language-text">Lr3/
-├── backend/     # Django API (clinic app)
-├── frontend/    # React client
-├── practice/    # Practice 3.1 (cars ORM) + 3.2 (warriors DRF)
-└── docs/        # MkDocs report
+<pre><code class="language-text">Lr4/
+├── backend/                 # API клиники и Swagger
+├── frontend/                # клиент клиники на React и Material UI
+├── practice/practice_4_2/   # практика 4.2: React-клиент и API воинов
+├── practice/practice_4_3/   # практика 4.3: CORS
+└── docs/                    # этот отчёт
 </code></pre>
-<hr />
-<h2 id="data-model">Data model</h2>
-<h3 id="doctor">Doctor</h3>
-<ul>
-<li>FIO, specialty, education, gender, birth date</li>
-<li>work_start / work_end, employment contract number and date</li>
-<li>related schedules (<code>related_name="schedules"</code>)</li>
-</ul>
-<h3 id="doctorschedule">DoctorSchedule</h3>
-<ul>
-<li>weekday (0–6), <code>is_working</code></li>
-</ul>
-<h3 id="cabinet">Cabinet</h3>
-<ul>
-<li>number, work hours, responsible doctor, internal phone</li>
-</ul>
-<h3 id="service">Service</h3>
-<ul>
-<li>price-list item: name, specialty, price</li>
-</ul>
-<h3 id="patient">Patient</h3>
-<ul>
-<li>medical card: FIO, birth date, gender, phone, address, passport, card_number</li>
-</ul>
-<h3 id="appointment">Appointment</h3>
-<ul>
-<li>patient, doctor, cabinet, service</li>
-<li>visited_at, diagnosis, condition, recommendations</li>
-<li>cost (copied from service), <code>is_paid</code></li>
-</ul>
-<hr />
-<h2 id="auth-djoser">Auth (Djoser)</h2>
+<h2 id="_4">Экраны и эндпоинты</h2>
 <table>
 <thead>
 <tr>
-<th>Method</th>
-<th>URL</th>
-<th>Purpose</th>
+<th>Экран</th>
+<th>Маршрут</th>
+<th>Эндпоинты</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>POST</td>
-<td><code>/api/auth/users/</code></td>
-<td>register</td>
+<td>Врачи</td>
+<td><code>/</code></td>
+<td><code>GET /api/doctors/</code></td>
 </tr>
 <tr>
-<td>POST</td>
-<td><code>/api/auth/token/login/</code></td>
-<td>get token (<code>auth_token</code>)</td>
+<td>Карточка врача</td>
+<td><code>/doctors/:id</code></td>
+<td><code>GET /api/doctors/&lt;id&gt;/</code></td>
 </tr>
 <tr>
-<td>GET</td>
-<td><code>/api/auth/users/me/</code></td>
-<td>current user</td>
+<td>Пациенты</td>
+<td><code>/patients</code></td>
+<td><code>GET/POST /api/patients/</code></td>
 </tr>
 <tr>
-<td>GET</td>
-<td><code>/api/me/</code></td>
-<td>same profile via clinic app</td>
-</tr>
-</tbody>
-</table>
-<p>Client stores token and sends <code>Authorization: Token &lt;key&gt;</code>.</p>
-<hr />
-<h2 id="api-endpoints">API endpoints</h2>
-<p>Base prefix: <code>/api/</code></p>
-<table>
-<thead>
-<tr>
-<th>Method</th>
-<th>URL</th>
-<th>Access</th>
-<th>Purpose</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>GET/POST</td>
-<td><code>/doctors/</code></td>
-<td>GET all / POST staff</td>
-<td>doctors</td>
+<td>Приёмы</td>
+<td><code>/appointments</code></td>
+<td><code>GET/POST /api/appointments/</code>, <code>PATCH /api/appointments/&lt;id&gt;/pay/</code></td>
 </tr>
 <tr>
-<td>GET/PATCH/DELETE</td>
-<td><code>/doctors/&lt;id&gt;/</code></td>
-<td>GET all / write staff</td>
-<td>doctor detail</td>
+<td>Аналитика</td>
+<td><code>/analytics</code></td>
+<td><code>GET /api/analytics/...</code></td>
 </tr>
 <tr>
-<td>GET/POST</td>
-<td><code>/patients/</code></td>
-<td>auth</td>
-<td>patients</td>
+<td>Медкарта</td>
+<td><code>/profile</code></td>
+<td><code>GET/POST /api/patients/</code></td>
 </tr>
 <tr>
-<td>GET/POST</td>
-<td><code>/appointments/</code></td>
-<td>auth</td>
-<td>visits</td>
+<td>Вход</td>
+<td><code>/login</code></td>
+<td><code>POST /api/auth/token/login/</code></td>
 </tr>
 <tr>
-<td>PATCH</td>
-<td><code>/appointments/&lt;id&gt;/pay/</code></td>
-<td>auth</td>
-<td>mark paid</td>
+<td>Регистрация</td>
+<td><code>/register</code></td>
+<td><code>POST /api/auth/users/</code></td>
 </tr>
 <tr>
-<td>GET/POST</td>
-<td><code>/services/</code>, <code>/cabinets/</code></td>
-<td>mixed</td>
-<td>dictionaries</td>
-</tr>
-<tr>
-<td>GET</td>
-<td><code>/analytics/doctor-patients/?doctor=</code></td>
-<td>auth</td>
-<td>patients of a doctor</td>
-</tr>
-<tr>
-<td>GET</td>
-<td><code>/analytics/ent-patients/</code></td>
-<td>auth</td>
-<td>ENT patients born after 1987</td>
-</tr>
-<tr>
-<td>GET</td>
-<td><code>/analytics/doctors-by-weekday/?weekday=</code></td>
-<td>auth</td>
-<td>doctors working that day</td>
-</tr>
-<tr>
-<td>GET</td>
-<td><code>/analytics/appointments-by-date/</code></td>
-<td>auth</td>
-<td>counts by date</td>
-</tr>
-<tr>
-<td>GET</td>
-<td><code>/analytics/costs/</code></td>
-<td>auth</td>
-<td>sums by day and doctor</td>
-</tr>
-<tr>
-<td>GET</td>
-<td><code>/analytics/paid-patients/</code></td>
-<td>auth</td>
-<td>patients who paid</td>
-</tr>
-<tr>
-<td>GET</td>
-<td><code>/analytics/doctors-report/?from=&amp;to=</code></td>
-<td>staff</td>
-<td>income report</td>
+<td>Учётные данные</td>
+<td><code>/account</code></td>
+<td><code>POST /api/auth/users/set_username/</code>, <code>POST /api/auth/users/set_password/</code></td>
 </tr>
 </tbody>
 </table>
-<hr />
-<h2 id="frontend-pages">Frontend pages</h2>
-<p>Same layout style as Lab 2 (<code>pages/</code>, <code>components/</code>, <code>context/AuthContext/</code>, SCSS):</p>
-<ul>
-<li><code>/</code> — doctors catalog (search, filter, pagination)</li>
-<li><code>/doctors/:id</code> — doctor card + schedule</li>
-<li><code>/patients</code> — list + create medical card</li>
-<li><code>/appointments</code> — visits, create, pay</li>
-<li><code>/analytics</code> — all analytical queries + staff report</li>
-<li><code>/login</code>, <code>/register</code> — Djoser auth</li>
-</ul>
-<hr />
-<h2 id="practice-31-32">Practice 3.1 / 3.2</h2>
-<p>Folder <code>practice/</code>:</p>
-<ul>
-<li><code>practice_3_1/</code> — автомобили из практики 2.1: ORM create / filter / aggregate (<code>orm_queries.py</code>)</li>
-<li><code>practice_3_2/</code> — воины: DRF serializers, CRUD, <code>related_name</code> / m2m</li>
-</ul>
-<p>See <code>practice/README.md</code>.</p>
-<hr />
-<h2 id="run">Run</h2>
-<h3 id="backend">Backend</h3>
-<pre><code class="language-bash">source /path/to/.venv/bin/activate
-cd students/k3339/Fedorova_Maria/Lr3/backend
-pip install -r requirements.txt
-python manage.py migrate
-python manage.py seed_clinic
-python manage.py runserver
-</code></pre>
-<p>Demo users after seed:</p>
+<p>Токен хранится в <code>localStorage</code> и уходит заголовком <code>Authorization: Token &lt;key&gt;</code>.</p>
+<p>Swagger: http://127.0.0.1:8000/api/swagger/</p>
+<h2 id="_5">Роли</h2>
 <table>
 <thead>
 <tr>
-<th>Login</th>
-<th>Password</th>
-<th>Role</th>
+<th>Логин</th>
+<th>Пароль</th>
+<th>Роль</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>admin</code></td>
 <td><code>admin123</code></td>
-<td>admin (full access)</td>
+<td>полный доступ</td>
 </tr>
 <tr>
 <td><code>manager</code></td>
 <td><code>manager123</code></td>
-<td>staff</td>
+<td>сотрудник</td>
 </tr>
 <tr>
 <td><code>doctor</code></td>
 <td><code>doctor123</code></td>
-<td>doctor (ENT Smirnova)</td>
+<td>врач (ЛОР Смирнова)</td>
 </tr>
 <tr>
 <td><code>patient</code></td>
 <td><code>patient123</code></td>
-<td>patient (Petrova)</td>
+<td>пациент (Петрова)</td>
 </tr>
 </tbody>
 </table>
-<p>Roles:</p>
+<p>Гость видит каталог врачей. После регистрации можно оформить медкарту. Пациент видит свои приёмы и оплачивает их. Врач работает со своими пациентами. Сотрудник ведёт справочники и отчёты.</p>
+<h2 id="cors-43">CORS (практика 4.3)</h2>
+<p>Клиент и API — разные источники: <code>http://127.0.0.1:5173</code> и <code>http://127.0.0.1:8000</code>.</p>
+<p>В <code>backend/config/settings.py</code>:</p>
 <ul>
-<li><strong>Guest / new user</strong> — doctors catalog; after register can create own medical card</li>
-<li><strong>Patient</strong> — own appointments + pay</li>
-<li><strong>Doctor</strong> — own patients / appointments, create visits (forced to self)</li>
-<li><strong>Admin</strong> — full CRUD + analytics / reports</li>
+<li>приложение <code>corsheaders</code>;</li>
+<li><code>CorsMiddleware</code> выше <code>CommonMiddleware</code>;</li>
+<li><code>CORS_ALLOWED_ORIGINS</code> для <code>localhost</code> и <code>127.0.0.1</code> на портах 5173 и 5174.</li>
 </ul>
-<p>API: <code>http://127.0.0.1:8000/api/</code></p>
-<h3 id="frontend">Frontend</h3>
-<pre><code class="language-bash">cd students/k3339/Fedorova_Maria/Lr3/frontend
+<p><code>CORS_ALLOW_ALL_ORIGINS</code> не включён. Запросы с JSON проходят preflight (OPTIONS); в ответе должен быть <code>Access-Control-Allow-Origin</code>.</p>
+<p>Для учебного клиента воинов те же настройки лежат в <code>practice/practice_4_2/backend</code>: origin <code>http://127.0.0.1:5175</code> и <code>http://localhost:5175</code>. Кратко это описано в <code>practice/practice_4_3/README.md</code>.</p>
+<h2 id="42">Практика 4.2</h2>
+<p>Учебный клиент, не клиника. Сделан отдельно от основного проекта.</p>
+<ul>
+<li><code>/hi</code> — первый компонент;</li>
+<li><code>/warriors</code> — страница запрашивает <code>GET /api/warriors/</code>, форма делает <code>POST /api/warriors/</code>, список получает массив через props.</li>
+</ul>
+<p>Запуск — в <code>practice/README.md</code>. Порт клиента 5175, API воинов 8001.</p>
+<h2 id="_6">Запуск клиники</h2>
+<pre><code class="language-bash">source /path/to/.venv/bin/activate
+cd students/k3339/Fedorova_Maria/Lr4/backend
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py seed_clinic
+python manage.py runserver
+</code></pre>
+<pre><code class="language-bash">cd students/k3339/Fedorova_Maria/Lr4/frontend
 npm install
 npm run dev
 </code></pre>
-<p>Client: <code>http://127.0.0.1:5173</code></p>
-<h3 id="mkdocs">MkDocs</h3>
-<pre><code class="language-bash">cd students/k3339/Fedorova_Maria/Lr3
+<p>Клиент: http://127.0.0.1:5173</p>
+<pre><code class="language-bash">cd students/k3339/Fedorova_Maria/Lr4
 mkdocs serve
 </code></pre>
-<h3 id="tests">Tests</h3>
-<pre><code class="language-bash">cd backend &amp;&amp; python manage.py test clinic
-cd ../practice/practice_3_1 &amp;&amp; python manage.py test
-cd ../practice_3_2 &amp;&amp; python manage.py test
-</code></pre>
-<hr />
-<h2 id="postgresql-note">PostgreSQL note</h2>
-<p>Tables live in schema <code>clinic</code> inside PostgreSQL database <code>tours_db</code> (user <code>tours_user</code>) so Lab 2 and Lab 3 stay isolated without a separate superuser database. Settings use <code>search_path=clinic,public</code>.</p></div>
+<p>База — схема <code>clinic</code> в <code>tours_db</code>. Отдельный суперпользователь не нужен.</p></div>
             </div>
         </div>
 
@@ -479,5 +352,5 @@ cd ../practice_3_2 &amp;&amp; python manage.py test
 
 <!--
 MkDocs version : 1.6.1
-Build Date UTC : 2026-10-30 11:53:13.481080+00:00
+Build Date UTC : 2026-12-17 20:02:37.987133+00:00
 -->
